@@ -1,0 +1,13 @@
+![codecratu, written in letters over a river that goes through three seasons](header.gif)
+
+### Moving pictures made with Python and plain letters
+
+I write small programs that draw. Every picture is a grid of letters, and every reel shows the code being typed below it.
+
+**[Watch the reels on Instagram](https://www.instagram.com/codecratu/)** · **[Get the code](https://github.com/codecratuu?tab=repositories)**
+
+| Latest reel | What you see | Code |
+|---|---|---|
+| Nature | An old tree and a wooden boat go through summer, autumn and winter | [nature](https://github.com/codecratuu/nature) |
+
+Built with Python and NumPy.
