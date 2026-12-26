@@ -6,8 +6,9 @@ I write small programs that draw. Every picture is a grid of letters, and every 
 
 **[Watch the reels on Instagram](https://www.instagram.com/codecratu/)** · **[Get the code](https://github.com/codecratuu?tab=repositories)**
 
-| Latest reel | What you see | Code |
+| Reel | What you see | Code |
 |---|---|---|
+| Candle | Five candles are lit one by one and then blown out | [candle](https://github.com/codecratuu/candle) |
 | Nature | An old tree and a wooden boat go through summer, autumn and winter | [nature](https://github.com/codecratuu/nature) |
 
 Built with Python and NumPy.
