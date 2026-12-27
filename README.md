@@ -8,6 +8,7 @@ I write small programs that draw. Every picture is a grid of letters, and every 
 
 | Reel | What you see | Code |
 |---|---|---|
+| Daisy | A daisy bouquet loses its petals, grows back and ties its own bow | [daisy](https://github.com/codecratuu/daisy) |
 | Bloom | Ten flowers open one by one behind a full moon | [bloom](https://github.com/codecratuu/bloom) |
 | Candle | Five candles are lit one by one and then blown out | [candle](https://github.com/codecratuu/candle) |
 | Nature | An old tree and a wooden boat go through summer, autumn and winter | [nature](https://github.com/codecratuu/nature) |
